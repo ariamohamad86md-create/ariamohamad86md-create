@@ -1,29 +1,55 @@
 <div align="center">
-  <img src="./2am-banner.jpg" width="100%" alt="2AM | The night is still unwritten" />
 
-  <sub>02:00 AM &nbsp; / &nbsp; STILL AWAKE</sub>
+<!-- HERO: 2Am × The Dark Place -->
+<picture>
+  <img src="./assets/hero.svg" alt="2Am — Jr. Front-End Dev" width="100%" />
+</picture>
 
-  ### Somewhere between code and a fading memory.
+<br/><br/>
 
-  *LVL 10 Vibe Coder · Rookie*
-</div>
+<!-- NOW PLAYING: i love u. by wiv -->
+<picture>
+  <img src="./assets/now-playing.svg" alt="Now Playing: i love u. by wiv" width="100%" />
+</picture>
 
----
+<br/><br/>
 
-### 01 / The manuscript
+<!-- ABOUT & TECH STACK -->
+<picture>
+  <img src="./assets/about-stack.svg" alt="About 2Am & Tech Stack" width="100%" />
+</picture>
 
-I build things out of curiosity. Exploring software, minimal design and the strange little ideas that keep me awake.
+<br/><br/>
 
-### 02 / Work in progress
+<!-- LIVE GITHUB STATS -->
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=ariamohamad86md-create&show_icons=true&bg_color=0b0912&title_color=fb7185&text_color=cbd5e1&icon_color=fbbf24&border_color=23192d&border_radius=12&hide_rank=true" height="160" alt="GitHub Stats" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ariamohamad86md-create&layout=compact&bg_color=0b0912&title_color=fb7185&text_color=cbd5e1&border_color=23192d&border_radius=12" height="160" alt="Top Languages" />
+</p>
 
-`Vibe coding` · `UI/UX` · `Web development` · `Creative experiments`
+<br/>
 
-Learning, building, breaking things and putting them back together.
+<!-- CONTACT -->
+<table>
+  <tr>
+    <td align="center">
+      <a href="https://github.com/ariamohamad86md-create">
+        <code>[ ◈ GITHUB · ariamohamad86md-create ]</code>
+      </a>
+    </td>
+    <td align="center">
+      <a href="https://t.me/Mamali806">
+        <code>[ ✦ TELEGRAM · @Mamali806 ]</code>
+      </a>
+    </td>
+  </tr>
+</table>
 
-[Explore my repositories](https://github.com/ariamohamad86md-create?tab=repositories)
+<br/>
 
----
+<!-- FOOTER -->
+<picture>
+  <img src="./assets/footer.svg" alt="2Am — The Dark Place" width="100%" />
+</picture>
 
-<div align="center">
-  <sub>THE LIGHT IS STILL ON.</sub>
 </div>
